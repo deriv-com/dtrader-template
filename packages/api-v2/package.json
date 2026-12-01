@@ -8,7 +8,7 @@
     },
     "dependencies": {
         "@deriv-com/utils": "^0.0.42",
-        "@deriv-com/translations": "1.4.0",
+        "@deriv-com/translations": "1.8.2",
         "@deriv/deriv-api": "^1.0.15",
         "@deriv/shared": "^1.0.0",
         "@deriv/utils": "^1.0.0",

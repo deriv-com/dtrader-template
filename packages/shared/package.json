@@ -41,14 +41,14 @@
         "typescript": "^5.0.0"
     },
     "dependencies": {
-        "@deriv-com/translations": "1.4.0",
+        "@deriv-com/translations": "1.8.2",
         "@deriv-com/utils": "^0.0.42",
         "@deriv/quill-icons": "2.2.1",
         "@types/js-cookie": "^3.0.1",
         "canvas-toBlob": "^1.0.0",
         "dayjs": "^1.11.11",
         "extend": "^3.0.2",
-        "i18next": "^22.4.6",
+        "i18next": "^27.1.2",
         "js-cookie": "^3.0.8",
         "mobx": "^6.6.1",
         "moment": "^2.29.2",
