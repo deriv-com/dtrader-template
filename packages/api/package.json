@@ -12,14 +12,14 @@
         "@deriv/deriv-api": "^1.0.15",
         "@deriv/shared": "^1.0.0",
         "@deriv/stores": "^1.0.0",
-        "@deriv-com/translations": "1.4.0",
+        "@deriv-com/translations": "1.8.2",
         "@deriv/utils": "^1.0.0",
         "@simplewebauthn/typescript-types": "^8.3.4",
         "@tanstack/react-query": "^4.28.0",
         "dayjs": "^1.11.11",
         "js-cookie": "^3.0.8",
         "react": "^18.2.0",
-        "react-i18next": "^11.11.0",
+        "react-i18next": "^18.0.3",
         "usehooks-ts": "^2.7.0"
     },
     "devDependencies": {
