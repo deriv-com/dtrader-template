@@ -6,7 +6,7 @@
         "packages/*"
     ],
     "engines": {
-        "node": "^22.14.0 || ^24.10.0"
+        "node": "^24.22.1"
     },
     "overrides": {
         "eslint": "^8.57.1",
@@ -24,14 +24,18 @@
         "brace-expansion": "1.1.21",
         "@xmldom/xmldom": "0.8.15",
         "yaml": "2.9.0",
-        "serialize-javascript": "7.1.3",
-        "qs": "6.16.1",
+        "serialize-javascript": "7.1.4",
+        "qs": "6.16.2",
         "uuid": "12.0.1",
         "fast-uri": "3.1.9",
         "ip-address": "10.1.1",
-        "follow-redirects": "1.16.2",
+        "follow-redirects": "1.16.3",
         "@babel/plugin-transform-modules-systemjs": "7.29.4",
         "proxy-addr": "2.0.8",
+        "source-map-js": "1.2.4",
+        "compression": "1.8.2",
+        "undici": "6.29.1",
+        "launch-editor": "2.14.2",
         "ejs": {
             "minimatch": {
                 "brace-expansion": "5.0.12"
@@ -71,14 +75,21 @@
         },
         "workbox-build": {
             "rollup-plugin-terser": {
-                "serialize-javascript": "7.1.3"
+                "serialize-javascript": "7.1.4"
             }
-        },
-        "@typescript-eslint/typescript-estree": {
-            "minimatch": "11.0.1"
         },
         "formik": {
             "lodash-es": "4.18.1"
+        },
+        "@deriv-com/translations": {
+            "glob": "14.0.6",
+            "brace-expansion": "5.0.12"
+        },
+        "@typescript-eslint/typescript-estree": {
+            "minimatch": {
+                ".": "11.0.9",
+                "brace-expansion": "5.0.12"
+            }
         }
     },
     "devDependencies": {
@@ -112,8 +123,6 @@
         "@types/react-dom": "^18.0.0",
         "@types/react-router-dom": "^5.1.6",
         "@types/react-virtualized": "^9.21.21",
-        "body-parser": "^1.20.9",
-        "compression": "^1.8.2",
         "copy-anything": "^4.0.5",
         "dotenv-webpack": "^8.0.1",
         "husky": "^7.0.0",
@@ -121,7 +130,6 @@
         "jest-chain": "^1.1.6",
         "jest-environment-jsdom": "^29.7.0",
         "jest-extended": "^4.0.2",
-        "launch-editor": "^2.14.2",
         "lint-staged": "^11.2.6",
         "node-abort-controller": "^3.1.1",
         "postcss": "^8.5.28",
@@ -155,19 +163,16 @@
         "@babel/plugin-proposal-export-namespace-from": "^7.18.9",
         "@babel/preset-typescript": "^7.24.7",
         "@deriv-com/smartcharts-champion": "^1.9.3",
-        "@deriv-com/translations": "^1.4.0",
+        "@deriv-com/translations": "^1.8.2",
         "@types/react-transition-group": "^4.4.5",
         "babel-jest": "^29.7.0",
         "dotenv": "^8.2.0",
-        "follow-redirects": "1.16.2",
         "nth-check": "2.0.1",
-        "pbkdf2": "^3.1.7",
+        "pbkdf2": "3.1.7",
         "proxy-addr": "2.0.8",
-        "qs": "6.16.1",
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
         "react-toastify": "^9.1.3",
-        "serialize-javascript": "7.1.3",
         "typescript": "^5.0.0"
     },
     "optionalDependencies": {

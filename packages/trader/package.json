@@ -11,7 +11,7 @@
         "test:eslint": "eslint \"./src/**/*.?(js|jsx|ts|tsx)\""
     },
     "engines": {
-        "node": "^22.14.0 || ^24.10.0"
+        "node": "^24.22.1"
     },
     "repository": {
         "type": "git",
@@ -90,7 +90,7 @@
         "@deriv/quill-icons": "2.2.1",
         "@deriv/shared": "^1.0.0",
         "@deriv/stores": "^1.0.0",
-        "@deriv-com/translations": "1.4.0",
+        "@deriv-com/translations": "1.8.2",
         "@deriv/utils": "^1.0.0",
         "@lottiefiles/dotlottie-react": "0.7.2",
         "@tanstack/react-query": "^4.36.1",

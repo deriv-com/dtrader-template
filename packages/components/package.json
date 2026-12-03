@@ -5,7 +5,7 @@
     "main": "src/index.ts",
     "private": true,
     "engines": {
-        "node": "^22.14.0 || ^24.10.0"
+        "node": "^24.22.1"
     },
     "scripts": {
         "start": "rimraf lib && npm run test && npm run serve",
@@ -50,7 +50,7 @@
     },
     "dependencies": {
         "@cloudflare/stream-react": "^1.9.1",
-        "@deriv-com/translations": "1.4.0",
+        "@deriv-com/translations": "1.8.2",
         "@deriv-com/ui": "1.36.4",
         "@deriv/api": "^1.0.0",
         "@deriv/shared": "^1.0.0",

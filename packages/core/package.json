@@ -23,7 +23,7 @@
         "url": "https://github.com/deriv-com/derivatives-trader/issues"
     },
     "engines": {
-        "node": "^22.14.0 || ^24.10.0"
+        "node": "^24.22.1"
     },
     "homepage": "https://github.com/deriv-com/derivatives-trader",
     "devDependencies": {
@@ -90,7 +90,7 @@
         "core-js": "^3.47.0",
         "@deriv-com/quill-tokens": "2.0.32",
         "@deriv-com/quill-ui": "1.24.13",
-        "@deriv-com/translations": "1.4.0",
+        "@deriv-com/translations": "1.8.2",
         "@deriv-com/ui": "1.36.4",
         "@deriv-com/utils": "^0.0.42",
         "@deriv/api": "^1.0.0",
@@ -111,7 +111,7 @@
         "extend": "^3.0.2",
         "formik": "^2.1.4",
         "framer-motion": "^6.5.1",
-        "i18next": "^22.4.6",
+        "i18next": "^27.1.2",
         "js-cookie": "^3.0.8",
         "loadjs": "^4.2.0",
         "lodash.debounce": "^4.0.8",
@@ -127,7 +127,7 @@
         "react": "^18.2.0",
         "react-content-loader": "^6.2.0",
         "react-dom": "^18.2.0",
-        "react-i18next": "^11.11.0",
+        "react-i18next": "^18.0.3",
         "react-router": "^5.2.0",
         "react-router-dom": "^5.2.0",
         "react-tiny-popover": "^7.0.1",
