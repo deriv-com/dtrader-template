@@ -36,6 +36,9 @@
         "compression": "1.8.2",
         "undici": "6.29.1",
         "launch-editor": "2.14.2",
+        "http-proxy-middleware": "2.0.12",
+        "websocket-driver": "0.8.2",
+        "ws": "8.23.0",
         "ejs": {
             "minimatch": {
                 "brace-expansion": "5.0.12"
