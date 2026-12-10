@@ -14,7 +14,7 @@ A comprehensive TypeScript/React-based derivatives trading platform built with M
 **Main Tech Stack:** React 18, MobX 6, TypeScript 5, Webpack 5, Jest 29
 **Build System:** Webpack with separate configs per package
 **Architecture Pattern:** Multi-store reactive state management + component-driven UI
-**Node Version:** 24.22.1+ (24.x, see the repository `.nvmrc`). Node 22 is no longer supported; 24.22.1 is the minimum patched version (CVE-2026-111497)
+**Node Version:** 24.24.0+ (24.x, see the repository `.nvmrc`). Node 22 is no longer supported; 24.24.0 is the minimum patched version (Node.js December 2026 security releases)
 
 ## Common Commands
 

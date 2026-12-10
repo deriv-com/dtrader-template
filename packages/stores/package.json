@@ -5,7 +5,7 @@
     "main": "src/index.ts",
     "sideEffects": false,
     "engines": {
-        "node": "^24.22.1"
+        "node": "^24.24.0"
     },
     "dependencies": {
         "@deriv/api": "1.0.0",

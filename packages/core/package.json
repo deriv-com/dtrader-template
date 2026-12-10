@@ -23,7 +23,7 @@
         "url": "https://github.com/deriv-com/derivatives-trader/issues"
     },
     "engines": {
-        "node": "^24.22.1"
+        "node": "^24.24.0"
     },
     "homepage": "https://github.com/deriv-com/derivatives-trader",
     "devDependencies": {
